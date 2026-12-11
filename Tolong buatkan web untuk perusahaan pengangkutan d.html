@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Bahari Alam Ceria — Pelabuhan Khusus Batubara, Stockpile & Pengolahan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0284c7',
+                            850: '#0b1d3a',
+                            900: '#071124',
+                            950: '#040914'
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'neutral' });
+    </script>
+<script src="https://felo.ai/js/iframe.js?v=1796893510833"></script>
+ <style>
+* {
+  scrollbar-width: thin !important;
+  scrollbar-color: #bfc5ce transparent !important;
+}
+*::-webkit-scrollbar {
+  width: 6px !important;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: #bfc5ce !important;
+  border-radius: 9999px !important;
+}
+*::-webkit-scrollbar-track {
+  background-color: transparent !important;
+  border-radius: 9999px !important;
+}
+</style></head>
+<body class="bg-slate-50 text-slate-800 dark:bg-brand-950 dark:text-slate-100 transition-colors duration-300 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-brand-900/80 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-12 h-12 rounded-xl bg-white dark:bg-slate-800 p-1.5 shadow-md border border-slate-200 dark:border-slate-700 flex items-center justify-center overflow-hidden">
+                    <img src="https://file.felo.ai/s3/view?path=search-ext-index-file/parse/c0b8f37b-cf94-42e2-88a9-fa55d74753d0/Logo.jpg" alt="PT. Bahari Alam Ceria Logo" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <span class="block font-bold text-lg tracking-tight text-slate-900 dark:text-white leading-tight">PT. BAHARI ALAM CERIA</span>
+                    <span class="block text-xs font-medium text-amber-600 dark:text-amber-500 tracking-wider uppercase">TUKS & Trading Batubara</span>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 font-medium text-sm">
+                <a href="#profil" class="text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-amber-400 transition-colors">Profil</a>
+                <a href="#layanan" class="text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-amber-400 transition-colors">Layanan</a>
+                <a href="#diagram" class="text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-amber-400 transition-colors">Alur Diagram</a>
+                <a href="#terminal" class="text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-amber-400 transition-colors">Terminal & Data</a>
+                <a href="#legalitas" class="text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-amber-400 transition-colors">Legalitas</a>
+                <a href="#kontak" class="text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-amber-400 transition-colors">Kontak</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-400 flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors focus:outline-none">
+                    <i class="fa-solid fa-moon dark:hidden"></i>
+                    <i class="fa-solid fa-sun hidden dark:block"></i>
+                </button>
+                <a href="#kontak" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold text-sm shadow-lg shadow-amber-500/20 transition-all">
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-slate-950 text-white py-24">
+            <div class="absolute inset-0 z-0 opacity-40 bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:24px_24px]"></div>
+            <div class="absolute inset-0 z-0 bg-gradient-to-tr from-brand-950 via-slate-900 to-slate-950"></div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-semibold uppercase tracking-widest mb-6">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Pelabuhan Khusus (TUKS) Berizin Resmi Kemenhub</span>
+                </div>
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight max-w-5xl mx-auto leading-tight mb-8">
+                    Solusi Terintegrasi <span class="bg-gradient-to-r from-amber-400 to-amber-200 bg-clip-text text-transparent">Pengangkutan & Penjualan Batubara</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto mb-12 font-light leading-relaxed">
+                    PT. Bahari Alam Ceria mengelola Pelabuhan Khusus Batubara, Stockpile modern, serta jasa pengolahan & Crushing batubara berstandar tinggi di Satui Barat, Tanah Bumbu, Kalimantan Selatan.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#diagram" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-base shadow-xl shadow-amber-500/20 transition-all flex items-center justify-center space-x-3">
+                        <span>Lihat Alur Diagram Logistik</span>
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                    <a href="#terminal" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-white/10 hover:bg-white/25 text-white font-semibold text-base backdrop-blur-md border border-white/20 transition-all flex items-center justify-center space-x-3">
+                        <span>Informasi Terminal & Legalitas</span>
+                    </a>
+                </div>
+                <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto pt-10 border-t border-slate-800/80">
+                    <div class="text-center">
+                        <span class="block text-3xl font-extrabold text-amber-400">25+</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">Tahun Pengalaman</span>
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-3xl font-extrabold text-amber-400">1 TUKS</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">Dermaga Aktif Satui</span>
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-3xl font-extrabold text-amber-400">46610</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">Klasifikasi KBLI</span>
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-3xl font-extrabold text-amber-400">2029</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">Masa Berlaku Izin</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="profil" class="py-24 bg-white dark:bg-brand-900 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="inline-flex items-center space-x-2 text-brand-600 dark:text-amber-400 font-semibold text-sm uppercase tracking-wider">
+                            <i class="fa-solid fa-building"></i>
+                            <span>Tentang PT. Bahari Alam Ceria</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight leading-tight">
+                            Keandalan Maritim & Rantai Pasok Energi Indonesia
+                        </h2>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-base">
+                            PT. Bahari Alam Ceria adalah perusahaan berizin resmi yang bergerak di bidang pengangkutan dan penjualan batubara (Trading Batubara). Kami beroperasi secara profesional dengan fasilitas Pelabuhan Khusus / Terminal Khusus (TUKS), Stockpile luas, serta layanan Crushing batubara yang berlokasi strategis di tepian Sungai Satui, Desa Satui Barat, Kecamatan Satui, Kabupaten Tanah Bumbu, Kalimantan Selatan.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold text-lg mb-3">
+                                    <i class="fa-solid fa-anchor"></i>
+                                </div>
+                                <h3 class="font-bold text-slate-900 dark:text-white mb-1">Pelabuhan Khusus (TUKS)</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-400">Dermaga khusus melayani kepentingan umum dan operasional batubara secara efisien.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold text-lg mb-3">
+                                    <i class="fa-solid fa-mountain"></i>
+                                </div>
+                                <h3 class="font-bold text-slate-900 dark:text-white mb-1">Stockpile & Crushing</h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-400">Fasilitas penumpukan dan pemecahan batubara untuk menyeragamkan kualitas dan kalori.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 p-8">
+                            <div class="absolute -right-20 -top-20 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                            <h3 class="text-xl font-bold mb-6 text-slate-900 dark:text-white flex items-center space-x-3">
+                                <i class="fa-solid fa-circle-info text-amber-500"></i>
+                                <span>Informasi Korporat Utama</span>
+                            </h3>
+                            <ul class="space-y-4 text-sm">
+                                <li class="flex justify-between py-3 border-b border-slate-200 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">Nama Perusahaan</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">PT. Bahari Alam Ceria</span>
+                                </li>
+                                <li class="flex justify-between py-3 border-b border-slate-200 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">Bidang Usaha</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">Pengangkutan & Penjualan Batubara</span>
+                                </li>
+                                <li class="flex justify-between py-3 border-b border-slate-200 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">KBLI / Kategori</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">46610 / Industri Maritim</span>
+                                </li>
+                                <li class="flex justify-between py-3 border-b border-slate-200 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">Lokasi Operasional</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white text-right">Jl. Propinsi Km 172, Satui Barat, Tanah Bumbu, Kalsel</span>
+                                </li>
+                                <li class="flex justify-between py-3">
+                                    <span class="text-slate-500 dark:text-slate-400 font-medium">Otoritas Pengawas</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white text-right">KSOP Kelas III Satui</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="layanan" class="py-24 bg-slate-100 dark:bg-brand-950 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-brand-600 dark:text-amber-400 font-semibold text-sm uppercase tracking-wider">Layanan Komprehensif</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mt-2 mb-4">Layanan Utama Perusahaan</h2>
+                    <p class="text-slate-600 dark:text-slate-300">Menyediakan layanan end-to-end dari perdagangan komoditas hingga fasilitas pelabuhan khusus dan pengolahan batubara.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="p-8 rounded-3xl bg-white dark:bg-brand-900 border border-slate-200 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-amber-500/50 transition-all group">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white">Trading Batubara</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Penjualan dan pengangkutan batubara resmi dengan standar kualitas terverifikasi untuk kebutuhan industri domestik maupun ekspor.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white dark:bg-brand-900 border border-slate-200 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-amber-500/50 transition-all group">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-ship"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white">Pelabuhan Khusus (TUKS)</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Operasional terminal khusus di Sungai Satui dengan dermaga andal untuk melayani bongkar muat tongkang dan kapal secara efisien.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white dark:bg-brand-900 border border-slate-200 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-amber-500/50 transition-all group">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white">Jasa Crushing Batubara</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Proses pemecahan dan penyeragaman ukuran (sizing) batubara menggunakan fasilitas modern sesuai spesifikasi kebutuhan buyer.
+                        </p>
+                    </div>
+                    <div class="p-8 rounded-3xl bg-white dark:bg-brand-900 border border-slate-200 dark:border-slate-800 shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-amber-500/50 transition-all group">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-warehouse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-slate-900 dark:text-white">Jasa Stockpile</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Area penumpukan sementara yang luas dengan manajemen bedding, drainase, dan pemadatan optimal untuk menjaga kualitas batubara tetap prima.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diagram" class="py-24 bg-white dark:bg-brand-900 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-brand-600 dark:text-amber-400 font-semibold text-sm uppercase tracking-wider">Visualisasi Proses Operasional</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mt-2 mb-4">Diagram Alur Rantai Pasok Batubara</h2>
+                    <p class="text-slate-600 dark:text-slate-300">Alur end-to-end dari area penambangan, stockpile, crushing, hingga pemuatan ke tongkang di Pelabuhan Khusus PT. Bahari Alam Ceria.</p>
+                </div>
+                
+                <div class="p-8 sm:p-12 rounded-3xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-x-auto">
+                    <div class="flex justify-center min-w-[700px]">
+                        <pre class="mermaid">
+                            flowchart TD
+                                A["1. Penambangan & Loading Pit\n(Excavator ke Dump Truck)"] --> B["2. Hauling Darat\n(Transportasi ke Stockpile)"]
+                                B --> C["3. Stockpile & Crushing\n(Homogenisasi & Sizing Batubara)"]
+                                C --> D["4. Jetty Loading\n(Pemuatan via Conveyor / Loader)"]
+                                D --> E["5. Pelayaran Sungai Satui\n(Tongkang / Barge & Tugboat)"]
+                                E --> F["6. Transshipment / Delivery\n(Mother Vessel / Buyer Utama)"]
+                                
+                                style A fill:#0284c7,stroke:#fff,stroke-width:2px,color:#fff
+                                style B fill:#0284c7,stroke:#fff,stroke-width:2px,color:#fff
+                                style C fill:#d97706,stroke:#fff,stroke-width:2px,color:#fff
+                                style D fill:#d97706,stroke:#fff,stroke-width:2px,color:#fff
+                                style E fill:#0b1d3a,stroke:#fff,stroke-width:2px,color:#fff
+                                style F fill:#0b1d3a,stroke:#fff,stroke-width:2px,color:#fff
+                        </pre>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+                    <div class="p-6 rounded-2xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800">
+                        <div class="text-amber-500 font-bold text-lg mb-2">Tahap 1-2: Penambangan & Hauling</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Pengangkutan material dari front tambang menuju area stockpile BAMC di Satui Barat dengan pengawasan tonase dan kualitas yang ketat.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800">
+                        <div class="text-amber-500 font-bold text-lg mb-2">Tahap 3-4: Stockpile & Crushing</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Proses pemecahan batubara (crushing) untuk menyeragamkan kalori & ukuran, dilanjutkan pemuatan efisien ke dermaga menggunakan belt conveyor.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800">
+                        <div class="text-amber-500 font-bold text-lg mb-2">Tahap 5-6: Pelayaran & Pengiriman</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Pendistribusian via tongkang menyusuri perairan Sungai Satui menuju kapal induk (mother vessel) atau langsung ke lokasi pembeli.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="terminal" class="py-24 bg-slate-100 dark:bg-brand-950 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-brand-600 dark:text-amber-400 font-semibold text-sm uppercase tracking-wider">Kapasitas & Statistik Operasional</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mt-2 mb-4">Informasi Terminal & Layanan TUKS</h2>
+                    <p class="text-slate-600 dark:text-slate-300">Data terstruktur operasional pelabuhan khusus dan spesifikasi logistik maritim PT. Bahari Alam Ceria.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 bg-white dark:bg-brand-900 p-8 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl">
+                        <h3 class="text-xl font-bold mb-6 text-slate-900 dark:text-white flex items-center space-x-3">
+                            <i class="fa-solid fa-chart-pie text-amber-500"></i>
+                            <span>Distribusi Proporsi Layanan Komersial</span>
+                        </h3>
+                        <div id="serviceChart" class="w-full h-80"></div>
+                    </div>
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="p-6 rounded-3xl bg-white dark:bg-brand-900 border border-slate-200 dark:border-slate-800 shadow-xl">
+                            <h3 class="text-lg font-bold mb-4 text-slate-900 dark:text-white flex items-center space-x-3">
+                                <i class="fa-solid fa-location-dot text-amber-500"></i>
+                                <span>Detail Geografis & Dermaga</span>
+                            </h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400">Titik Terminal</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">Desa Satui Barat, Kec. Satui</span>
+                                </li>
+                                <li class="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400">Kabupaten / Provinsi</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">Tanah Bumbu, Kalimantan Selatan</span>
+                                </li>
+                                <li class="flex justify-between py-2 border-b border-slate-100 dark:border-slate-800">
+                                    <span class="text-slate-500 dark:text-slate-400">Koordinat</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">-3.770083, 115.452083</span>
+                                </li>
+                                <li class="flex justify-between py-2">
+                                    <span class="text-slate-500 dark:text-slate-400">Fasilitas Dermaga</span>
+                                    <span class="font-semibold text-slate-900 dark:text-white">1 Dermaga / Jetty Aktif</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-6 rounded-3xl bg-amber-500 text-slate-950 shadow-xl">
+                            <h3 class="text-lg font-bold mb-2 flex items-center space-x-3">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Standar Kepatuhan Tinggi</span>
+                            </h3>
+                            <p class="text-sm font-medium leading-relaxed">
+                                Operasional terminal berada di bawah pengawasan Kantor Kesyahbandaran dan Otoritas Pelabuhan (KSOP) Kelas III Satui, menjamin kelancaran dan keselamatan pelayaran.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="legalitas" class="py-24 bg-white dark:bg-brand-900 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-brand-600 dark:text-amber-400 font-semibold text-sm uppercase tracking-wider">Legalitas & Kredibilitas</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mt-2 mb-4">Dasar Hukum & Perizinan Resmi</h2>
+                    <p class="text-slate-600 dark:text-slate-300">PT. Bahari Alam Ceria beroperasi dengan landasan hukum dan keputusan menteri perhubungan yang sah dan transparan.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-3xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold text-xl mb-6">
+                                <i class="fa-solid fa-file-contract"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-amber-600 dark:text-amber-400 uppercase tracking-wider">Keputusan Menteri</span>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1 mb-3">KM 114 Tahun 2019</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Pemberian Izin Penggunaan Sementara Terminal Khusus PT Bahari Alam Ceria di Tepian Sungai Satui, Desa Satui Barat, untuk melayani kepentingan umum.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 font-medium">
+                            Ditetapkan: 21 Mei 2019
+                        </div>
+                    </div>
+
+                    <div class="p-8 rounded-3xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold text-xl mb-6">
+                                <i class="fa-solid fa-file-shield"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-amber-600 dark:text-amber-400 uppercase tracking-wider">Keputusan Menteri</span>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1 mb-3">KM 331 Tahun 2020</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Perpanjangan dan penegasan izin penggunaan sementara terminal khusus pertambangan batubara PT Bahari Alam Ceria di Desa Satui Barat.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 font-medium">
+                            Ditetapkan: 16 Desember 2020
+                        </div>
+                    </div>
+
+                    <div class="p-8 rounded-3xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center font-bold text-xl mb-6">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-amber-600 dark:text-amber-400 uppercase tracking-wider">SK Izin Operasional</span>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1 mb-3">No. 0912220055385...</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Terdaftar resmi dalam direktori Terminal Khusus (Tersus) & TUKS Kementerian Perhubungan Republik Indonesia dengan masa berlaku hingga 2029.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 font-medium">
+                            Berlaku s.d. 8 Januari 2029
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="py-24 bg-slate-100 dark:bg-brand-950 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-brand-600 dark:text-amber-400 font-semibold text-sm uppercase tracking-wider">Hubungi Kami</span>
+                        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Mari Berkolaborasi Bersama Kami</h2>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Hubungi tim PT. Bahari Alam Ceria untuk kebutuhan trading batubara, pemanfaatan pelabuhan khusus, jasa stockpile, maupun layanan crushing.
+                        </p>
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 dark:text-white">Alamat Operasional</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Jl. Propinsi Km 172 Kecamatan Satui, Kabupaten Tanah Bumbu, Kalimantan Selatan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 dark:text-white">Telepon & Fax</h4>
+                                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Telp: +62 31 8540380<br>Fax: +62 31 8552966</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 bg-white dark:bg-brand-900 p-8 sm:p-10 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl">
+                        <h3 class="text-xl font-bold mb-6 text-slate-900 dark:text-white">Kirim Pesan atau Pertanyaan</h3>
+                        <form onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda telah terkirim kepada manajemen PT. Bahari Alam Ceria.');" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Nama Lengkap</label>
+                                    <input type="text" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500 transition-colors" placeholder="Nama Anda">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Email Perusahaan</label>
+                                    <input type="email" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500 transition-colors" placeholder="email@company.com">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Subjek Keperluan</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500 transition-colors" placeholder="Contoh: Kerja Sama Trading / TUKS">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Pesan</label>
+                                <textarea rows="4" required class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-brand-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500 transition-colors" placeholder="Tuliskan detail kebutuhan Anda..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-base shadow-lg shadow-amber-500/20 transition-all">
+                                Kirim Pesan Sekarang
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center overflow-hidden">
+                            <img src="https://file.felo.ai/s3/view?path=search-ext-index-file/parse/c0b8f37b-cf94-42e2-88a9-fa55d74753d0/Logo.jpg" alt="Logo" class="w-full h-full object-contain">
+                        </div>
+                        <span class="font-bold text-lg text-white">PT. BAHARI ALAM CERIA</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-sm leading-relaxed">
+                        Perusahaan resmi yang bergerak di bidang pengangkutan, penjualan batubara, pengelolaan pelabuhan khusus (TUKS), stockpile, dan jasa crushing di Kalimantan Selatan.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Navigasi Cepat</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#profil" class="hover:text-amber-400 transition-colors">Profil Perusahaan</a></li>
+                        <li><a href="#layanan" class="hover:text-amber-400 transition-colors">Layanan Utama</a></li>
+                        <li><a href="#diagram" class="hover:text-amber-400 transition-colors">Alur Diagram</a></li>
+                        <li><a href="#terminal" class="hover:text-amber-400 transition-colors">Terminal & Data</a></li>
+                        <li><a href="#legalitas" class="hover:text-amber-400 transition-colors">Legalitas Resmi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Regulasi & Sumber</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><span class="text-slate-300">KM 114 Tahun 2019</span></li>
+                        <li><span class="text-slate-300">KM 331 Tahun 2020</span></li>
+                        <li><span class="text-slate-300">KSOP Kelas III Satui</span></li>
+                        <li><span class="text-slate-300">Direktori Tersus Kemenhub</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs">
+                <p>&copy; 2026 PT. Bahari Alam Ceria. All rights reserved.</p>
+                <p class="mt-4 sm:mt-0">Designed by <span class="text-white font-semibold">anonym</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+        } else {
+            htmlElement.classList.remove('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (htmlElement.classList.contains('dark')) {
+                htmlElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                htmlElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+            initChart();
+        });
+
+        function initChart() {
+            const chartDom = document.getElementById('serviceChart');
+            if (!chartDom) return;
+            const myChart = echarts.init(chartDom, htmlElement.classList.contains('dark') ? 'dark' : null);
+            
+            const option = {
+                backgroundColor: 'transparent',
+                tooltip: {
+                    trigger: 'item',
+                    formatter: '{b}: {c}%'
+                },
+                legend: {
+                    bottom: '0%',
+                    left: 'center',
+                    textStyle: {
+                        color: htmlElement.classList.contains('dark') ? '#cbd5e1' : '#475569'
+                    }
+                },
+                series: [
+                    {
+                        name: 'Proporsi Layanan',
+                        type: 'pie',
+                        radius: ['45%', '70%'],
+                        avoidLabelOverlap: false,
+                        itemStyle: {
+                            borderRadius: 10,
+                            borderColor: htmlElement.classList.contains('dark') ? '#0b1d3a' : '#ffffff',
+                            borderWidth: 2
+                        },
+                        label: {
+                            show: true,
+                            formatter: '{b}\n{c}%',
+                            color: htmlElement.classList.contains('dark') ? '#cbd5e1' : '#475569'
+                        },
+                        data: [
+                            { value: 40, name: 'Trading Batubara', itemStyle: { color: '#0284c7' } },
+                            { value: 25, name: 'Pelabuhan Khusus (TUKS)', itemStyle: { color: '#f59e0b' } },
+                            { value: 20, name: 'Jasa Crushing', itemStyle: { color: '#0b1d3a' } },
+                            { value: 15, name: 'Jasa Stockpile', itemStyle: { color: '#64748b' } }
+                        ]
+                    }
+                ]
+            };
+            myChart.setOption(option);
+            window.addEventListener('resize', () => myChart.resize());
+        }
+
+        window.addEventListener('DOMContentLoaded', initChart);
+    </script>
+</body>
+</html>
